@@ -1,0 +1,17 @@
+# Core CV / detection / tracking
+ultralytics>=8.3.0        # YOLO model, training, validation, built-in ByteTrack/BoT-SORT tracker
+opencv-python-headless>=4.9.0   # video I/O, drawing (headless = no GUI deps, works in Docker/servers)
+numpy>=1.26.0
+
+# API / deployment
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9   # required by FastAPI for file uploads
+
+# Dataset utilities
+pyyaml>=6.0
+
+# Note: `ultralytics` also pulls in torch/torchvision automatically. If you
+# have an NVIDIA GPU and want CUDA acceleration, install torch first
+# following https://pytorch.org/get-started/locally/ before installing
+# this file, otherwise pip will fetch a working CPU build by default.

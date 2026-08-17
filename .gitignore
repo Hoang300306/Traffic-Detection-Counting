@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Model weights (large binaries - document how to fetch instead of committing)
+*.pt
+!models/.gitkeep
+
+# Ultralytics run artifacts
+runs/
+
+# Outputs / generated data
+output/
+*.mp4
+!sample_data/synthetic_test.mp4
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Ultralytics local settings
+Ultralytics/
